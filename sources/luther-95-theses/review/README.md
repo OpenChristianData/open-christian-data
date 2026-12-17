@@ -21,6 +21,9 @@ None of these files establish acceptance or publication.
   `xml:id` findings).
 - `text-quality-review.md`: input-by-input disposition of the runner's
   `candidate/text-quality.json`.
+- `independence-and-method.md`: prior-exposure disclosure, code-level
+  independence limits, and shared producer/checker assumptions with their
+  corroboration.
 - `visual-review.md`: caller-owned review of six CVW frames plus presentation
   warnings and coverage limits.
 - `visual/`: verified CVW capture bundles (`capture.json`, `compare.json`,
