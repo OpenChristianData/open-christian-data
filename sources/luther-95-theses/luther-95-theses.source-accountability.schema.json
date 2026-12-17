@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openchristiandata.org/schemas/luther-95-theses/source-accountability-v1.schema.json",
+  "title": "OCD Luther 95 Theses PG274 source accountability",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "work_id",
+    "edition_id",
+    "acquisition_id",
+    "source_id",
+    "source_path",
+    "source_bytes",
+    "source_sha256",
+    "encoding",
+    "newline",
+    "line_count",
+    "regions",
+    "mapped",
+    "excluded",
+    "transformation_policy",
+    "contributor_credit",
+    "candidate_tei_sha256"
+  ],
+  "properties": {
+    "contract": {"const": "ocd-luther-95-theses-source-accountability-v1"},
+    "work_id": {"const": "luther-95-theses"},
+    "edition_id": {"const": "luther-95-theses-pg274-english"},
+    "acquisition_id": {"const": "luther-95-theses-pg274-acquired"},
+    "source_id": {"const": "luther-95-theses-pg274-english-retained"},
+    "source_path": {"const": "sources/luther-95-theses/pg274.txt"},
+    "source_bytes": {"const": 50091},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "encoding": {"const": "UTF-8"},
+    "newline": {"const": "CRLF"},
+    "line_count": {"const": 1122},
+    "regions": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "start_line", "end_line", "line_count", "disposition", "tei_target", "reason"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "start_line": {"type": "integer", "minimum": 1},
+          "end_line": {"type": "integer", "minimum": 1},
+          "line_count": {"type": "integer", "minimum": 1},
+          "disposition": {"enum": ["mapped", "excluded"]},
+          "tei_target": {"type": ["string", "null"]},
+          "reason": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "mapped": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title_page_text_lines", "heading_lines", "date_paragraphs", "introduction_paragraphs", "theses"],
+      "properties": {
+        "title_page_text_lines": {"const": 7},
+        "heading_lines": {"const": 3},
+        "date_paragraphs": {"const": 1},
+        "introduction_paragraphs": {"const": 2},
+        "theses": {"const": 95}
+      }
+    },
+    "excluded": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pg_wrapper_lines", "blank_lines", "english_conversion_notice_lines", "latin_witness_lines", "pg_license_lines"],
+      "properties": {
+        "pg_wrapper_lines": {"type": "integer", "minimum": 1},
+        "blank_lines": {"type": "integer", "minimum": 0},
+        "english_conversion_notice_lines": {"type": "integer", "minimum": 1},
+        "latin_witness_lines": {"type": "integer", "minimum": 1},
+        "pg_license_lines": {"type": "integer", "minimum": 1}
+      }
+    },
+    "transformation_policy": {"type": "string", "minLength": 1},
+    "contributor_credit": {"const": "Unit 7 Online (https://unit7.online)"},
+    "candidate_tei_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

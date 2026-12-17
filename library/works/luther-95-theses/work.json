@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "work_id": "luther-95-theses",
+  "title": "Disputation of Doctor Martin Luther on the Power and Efficacy of Indulgences",
+  "creators": [
+    {
+      "name": "Martin Luther",
+      "role": "author",
+      "evidence": [
+        "sources/luther-95-theses/pg274.txt#L42",
+        "sources/luther-95-theses/README.source.md"
+      ]
+    }
+  ],
+  "evidence": [
+    "sources/luther-95-theses/pg274.txt",
+    "sources/luther-95-theses/README.source.md",
+    "docs/ACQUISITIONS.md#cataloging-TFR-20261001-08"
+  ],
+  "original_language": {
+    "value": "la",
+    "source_metadata_subject": {
+      "kind": "work",
+      "id": "luther-95-theses"
+    }
+  },
+  "textual_forms": [
+    {
+      "textual_form_id": "luther-95-theses-english",
+      "title": "Disputation of Doctor Martin Luther on the Power and Efficacy of Indulgences (English translation, 1915)",
+      "language": "en",
+      "category": "prose",
+      "editions": [
+        {
+          "edition_id": "luther-95-theses-pg274-english",
+          "title": "Project Gutenberg eBook #274 English text (Works of Martin Luther, 1915, vol. 1, pp. 29-38)",
+          "language": "en",
+          "category": "prose",
+          "acquisition_ids": ["luther-95-theses-pg274-acquired"]
+        }
+      ]
+    }
+  ]
+}

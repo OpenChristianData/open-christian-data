@@ -1,0 +1,963 @@
+{
+  "contract": "ocd-corpus-review-session-v1",
+  "session": {
+    "browser_dispatch": "returned_false",
+    "candidate_sha256": [
+      "f354d130474125b129dd96d2909d5fafc07f6443460e32bbd06745e023160df0"
+    ],
+    "catalog_sha256": null,
+    "host": "127.0.0.1",
+    "implementation_contract": "ocd-cvw-serving-implementation-v1",
+    "implementation_sha256": "c861c5af5abaf47be07e890d80744b3eee8469dac78055169d860658718e71d8",
+    "origin": "http://127.0.0.1:54383",
+    "phases": {
+      "bind": {
+        "completed": true,
+        "elapsed_ms": 11,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:26.543Z"
+      },
+      "browser_dispatch": {
+        "completed": true,
+        "elapsed_ms": 4,
+        "message": "browser returned false",
+        "outcome": "failed",
+        "started_at_utc": "2026-12-17T20:30:27.009Z"
+      },
+      "candidate_validation": {
+        "completed": true,
+        "elapsed_ms": 51,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:25.118Z"
+      },
+      "identity": {
+        "completed": true,
+        "elapsed_ms": 1369,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:25.169Z"
+      },
+      "readiness": {
+        "completed": true,
+        "elapsed_ms": 440,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:26.562Z"
+      },
+      "resolve_inputs": {
+        "completed": true,
+        "elapsed_ms": 17,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:25.101Z"
+      },
+      "thread_start": {
+        "completed": true,
+        "elapsed_ms": 1,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:26.557Z"
+      }
+    },
+    "pid": 12268,
+    "port": 54383,
+    "preflight_elapsed_ms": 51,
+    "requested_port": 0,
+    "session_id": "2079546c931443aa96667023f7401376",
+    "startup_snapshot_sha256": "678b6af8b249d28e15392ab21a5c5557ceeaab53bf5f4104eb4a33c2ef788e53",
+    "state": "ready",
+    "time_to_ready_ms": 1904
+  },
+  "startup_snapshot": {
+    "built_frontend_asset_hashes": {
+      "assets/review-CulGUP07.css": {
+        "byte_length": 31028,
+        "sha256": "031c957c96fc3e6cccbb3da8bf4c566e666f52b0c90a30b7610593f875a9934b"
+      },
+      "assets/review-xaC_Jsse.js": {
+        "byte_length": 277325,
+        "sha256": "2b3b5020b2696b9a8eef206eef54d3de66a1c5352a30660d7a23db7b483bb0b7"
+      },
+      "review.html": {
+        "byte_length": 424,
+        "sha256": "554c61a27b4013dda3ca7d44d467f6f2cce7c8ae8833f4a4b648f09e006126b7"
+      }
+    },
+    "executable_identity": {
+      "byte_length": 255200,
+      "path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw-venv\\Scripts\\python.exe",
+      "sha256": "72b29481593c5da37c99248c82777fbfb56217ea7809b771bc760d0a9ecb179b",
+      "version": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "implementation_import_closure_sha256": "fc8f5d67dfc99bfd5f70abffefd8e1e027fa48ca781e566756f08b800927622d",
+    "implementation_manifest": {
+      "backend": {
+        "cvw_app/bounded_tei_crosswalk.py": {
+          "byte_length": 5234,
+          "sha256": "9e30a0d62ee2a464fa0f11c89dafa292216343498c5bbf6780fc88b01efbfa0a"
+        },
+        "cvw_app/bounded_tei_pagination.py": {
+          "byte_length": 3426,
+          "sha256": "f68157349b05a8d08d52df81d5c64fb13df86a061558571949bff6b9c63ca9c3"
+        },
+        "cvw_app/bounded_tei_projection.py": {
+          "byte_length": 12150,
+          "sha256": "0d6dd4ea71c3413671fe1c01e8183d4d7f342f2a7c0f59a85af40e10ad0dc73e"
+        },
+        "cvw_app/bounded_tei_provenance.py": {
+          "byte_length": 20187,
+          "sha256": "20d48f6a1a0ab35ad7d9f8adc8452363d98a750d07684f51269a0cf4afdf2fd4"
+        },
+        "cvw_app/bounded_xml_index.py": {
+          "byte_length": 12278,
+          "sha256": "23104d104c882be8e91b83344be7db9208c120a4eac0dbf280e8ad492583bf54"
+        },
+        "cvw_app/capture_review.py": {
+          "byte_length": 20053,
+          "sha256": "0623315d21809d120d3d7e502010bbd63cf5584e37ba4a0e79c454ceeb49a73a"
+        },
+        "cvw_app/hymn_tei.py": {
+          "byte_length": 2153,
+          "sha256": "74ebc104cb480b957a3a52986f61278d6b0d409aae07a9d382e328da76a516b5"
+        },
+        "cvw_app/hymnary_csv.py": {
+          "byte_length": 3311,
+          "sha256": "e523b4aae0d27ad6ae78fb0f0cbe995e03cc7ecfd317b1ae84bc399b29f47701"
+        },
+        "cvw_app/ingest_cache.py": {
+          "byte_length": 6634,
+          "sha256": "7416872c540e9dd9046cdb434a8415de1d3b3164e0115229994eec23b0427470"
+        },
+        "cvw_app/json_books.py": {
+          "byte_length": 13373,
+          "sha256": "e33ea673ea4dcfb83b46e0304d6f6f73cb41fb0b370889c03b5d5f1b7641f051"
+        },
+        "cvw_app/launch_windows.py": {
+          "byte_length": 36725,
+          "sha256": "139e694a052266ffa526559c88efc71c8054b7068bc7a1f8b9ccd2433b17a8be"
+        },
+        "cvw_app/library_admission.py": {
+          "byte_length": 10195,
+          "sha256": "ddcbadb2cebacaa03d47a03529d2f4508f7446618b847481bf3c3ac450c60b07"
+        },
+        "cvw_app/materialize_runtime.py": {
+          "byte_length": 25630,
+          "sha256": "3c90bdd66113783b556c142d5abfec4e046c9747306dbff40443f7db2eb9701d"
+        },
+        "cvw_app/native_images.py": {
+          "byte_length": 18898,
+          "sha256": "8b5ebda4bf13e21d4a9dde94690936aa492e4aa2b8202c1349747ee4d9fb745a"
+        },
+        "cvw_app/pdf_pages.py": {
+          "byte_length": 2398,
+          "sha256": "2931ccff1f571c92ff0c447f8f34d199186f6b9a421654ec5e7e8cd68caef6e2"
+        },
+        "cvw_app/projection_measurement.py": {
+          "byte_length": 5264,
+          "sha256": "c92709a780055e189d0620f7ae33d5982292e24dbbfd680165c58b7babe82535"
+        },
+        "cvw_app/renderer_nodes.py": {
+          "byte_length": 42691,
+          "sha256": "de5ab97d8a4e8efe3dc57114de14946d30fed51f098eb88f3782242a5fb06613"
+        },
+        "cvw_app/review_contract.py": {
+          "byte_length": 189105,
+          "sha256": "5d7cdabb2024ae06fc758dc1639b5cf110bbb20dae5d953740afb209249e5b96"
+        },
+        "cvw_app/review_renderers.py": {
+          "byte_length": 67259,
+          "sha256": "ce7036044f496120ba996e9002ca82ba12348405b934278e9eeb0d3a6e27963e"
+        },
+        "cvw_app/review_service.py": {
+          "byte_length": 41147,
+          "sha256": "4b69e4fbe02bfb1b0373f39f5f45fd65a8d322abf1424d2427091136d6ad28b4"
+        },
+        "cvw_app/selected_reading.py": {
+          "byte_length": 2918,
+          "sha256": "40b7e30e2911d7f9acbbb47c7e26e1c21dca30fb866c8eddb4f4f1489fe9e9f0"
+        },
+        "cvw_app/serving_identity.py": {
+          "byte_length": 13125,
+          "sha256": "024dfce5afbc66e519358111c59cb23388e034f5d0f73472f80ddc3ed2fc6649"
+        },
+        "cvw_app/session_observability.py": {
+          "byte_length": 9797,
+          "sha256": "2b3e7a6b0f41d0c9f9d37780c4679cba22c32921ce96dffbc0084fdb5394b6b7"
+        },
+        "cvw_app/stage_candidate.py": {
+          "byte_length": 5197,
+          "sha256": "8e9dadeebfb70887ad7d12c3963c7bd59c415e82ece1fa60e3582bcf26f953ec"
+        },
+        "cvw_app/structured_text.py": {
+          "byte_length": 5895,
+          "sha256": "3bfca011794e041d981266293e7b524d40c64e4d47ea6f68f6c8d9ec91336a06"
+        },
+        "cvw_app/sword_members.py": {
+          "byte_length": 5001,
+          "sha256": "995bfff8dd1c239c189ef873306749da44f12ce3504d302cba5166d87faaf137"
+        },
+        "cvw_app/tei_inline.py": {
+          "byte_length": 5136,
+          "sha256": "e04e71940e712cd278a287c1a162a1224d27cdc4748fbffdc2af22af78e175b2"
+        },
+        "cvw_app/tei_renderer.py": {
+          "byte_length": 57087,
+          "sha256": "239199e75a3380b4ac43ff3d77f2155022791c24952b706bbafdf93f4df66c27"
+        },
+        "cvw_app/text_decoding.py": {
+          "byte_length": 2334,
+          "sha256": "14f6c30f9890ac37c13ba573cab8a69d8bd2ee3b69a372544ba1dc64ed62414d"
+        },
+        "cvw_app/toml_books.py": {
+          "byte_length": 2914,
+          "sha256": "74c560f9482242d9e5522ac283615fea78be9c21669e6b9201b7c3d41a41f107"
+        },
+        "cvw_app/usfm_books.py": {
+          "byte_length": 5745,
+          "sha256": "48a95512a6980fb1832fd19d344a2dfc04f5db24f07d3e6ae1832127e05ee459"
+        },
+        "cvw_app/xml_books.py": {
+          "byte_length": 6771,
+          "sha256": "1b3c1ceb081645f0280df748e1221df26396df97ac0a5615068458cdc8630417"
+        },
+        "ocd_kernel/__init__.py": {
+          "byte_length": 50,
+          "sha256": "c1aa856c13fdd1e8bad66ed13656851c7369efddae324f297bbd6d0dd8a0b811"
+        },
+        "ocd_kernel/lib/__init__.py": {
+          "byte_length": 32,
+          "sha256": "a91be12d175596226f03681f759973eb407c762eb081b61a3700a77c973c8704"
+        },
+        "ocd_kernel/lib/atomic_io.py": {
+          "byte_length": 12160,
+          "sha256": "0065b1b2238e20619acf7e11d554e790dc026eea87e24dd7e1e9971f6f82f0dc"
+        },
+        "ocd_kernel/lib/path_io.py": {
+          "byte_length": 2965,
+          "sha256": "ace1648a7ae64713a4c3450a1cca8fa3b2f896f9cce68775083649c0930eeaa3"
+        },
+        "ocd_kernel/lib/storage_topology.py": {
+          "byte_length": 5406,
+          "sha256": "3d347f58f6ba91a54a5d2cf3388f64859964c6d9bce0c7e048dfbdef9229b81e"
+        },
+        "ocd_kernel/library/__init__.py": {
+          "byte_length": 76,
+          "sha256": "62d908147bdd57b3b8f1d845f4cfe07bf7a88e90b0284672c7819915dc72a2d8"
+        },
+        "ocd_kernel/library/_common.py": {
+          "byte_length": 5045,
+          "sha256": "827b23e3c52cd77daa701389febb60b9cdc23b8ea6dd80a738fdd7d0018d64f0"
+        },
+        "ocd_kernel/library/acquisitions.py": {
+          "byte_length": 29973,
+          "sha256": "6e2576e9c86f79ebe5c3d0b30a685ecd57e0c58f8d21ab7fea0e2d5093aa59a8"
+        },
+        "ocd_kernel/library/assessment.py": {
+          "byte_length": 23644,
+          "sha256": "c9287f39c7f56636214f607966f50945a334f7370f126fba2192f8a4ed391ff3"
+        },
+        "ocd_kernel/library/cataloging.py": {
+          "byte_length": 5355,
+          "sha256": "6ece96939febc6bda85f63a413f37fe0a4595127671cc470af03a1af42ff78cc"
+        },
+        "ocd_kernel/library/identities.py": {
+          "byte_length": 21850,
+          "sha256": "e4a0cb972707d575e254291993d900f90f7192c9755714aec39fba4b71ebb401"
+        },
+        "ocd_kernel/library/labels.py": {
+          "byte_length": 11620,
+          "sha256": "bb8a5e7f30d13a3e34726758a6ed3692a7e53d223a529b49d477343eaf97e125"
+        },
+        "ocd_kernel/library/record_read.py": {
+          "byte_length": 7605,
+          "sha256": "02a6f7d0b265a32785c5c46687ad6ea55f1fd865c4193fb197ef48de49914fad"
+        },
+        "ocd_kernel/library/research_leads.py": {
+          "byte_length": 21889,
+          "sha256": "5d03a717d34562a75f62572dbcf5b0a5be68050f6693ed06f40a79d54f92e4ab"
+        },
+        "ocd_kernel/library/rights.py": {
+          "byte_length": 11861,
+          "sha256": "9abb61c8d8a2d27189c6a0819cda821247d7cbdb0713dc69f70f9eca5d9dda85"
+        },
+        "ocd_kernel/library/source_selection.py": {
+          "byte_length": 12279,
+          "sha256": "e95968090550c80fb3f337043808a40ca3eb398cb4577a2b0234bf65710f5bf4"
+        },
+        "ocd_kernel/library/state.py": {
+          "byte_length": 16619,
+          "sha256": "65bdee70105d8fd86c0e4f4cbbe9f7962b6d421171ff9cd6f61c3a05fa3ffd36"
+        },
+        "ocd_kernel/library/views.py": {
+          "byte_length": 87587,
+          "sha256": "c37e45bbb9614ebabbc10c6c6a98684f5151e3a6746cb60660e6271857146f42"
+        },
+        "ocd_kernel/projection/__init__.py": {
+          "byte_length": 64,
+          "sha256": "f7d12d7057c281e48edc01ffd922eccb95f2b51681fbaf8a5fc5016e3651bb50"
+        },
+        "ocd_kernel/projection/categories/__init__.py": {
+          "byte_length": 39,
+          "sha256": "5e64c54d217c9a0d4b1958038ed04fd6da20e1024223c46c0aae9b10b29d1e2f"
+        },
+        "ocd_kernel/projection/categories/cassiodorus_source_profile.py": {
+          "byte_length": 12661,
+          "sha256": "b7b7497c26c4f5051457ffdd401156688ddc49b637f3943fc5612348d14087cb"
+        },
+        "ocd_kernel/projection/categories/coppens_pg70790_source_profile.py": {
+          "byte_length": 8906,
+          "sha256": "4b86d113de0d70fe368c0a4e7026ff7c946e5d2d377e5c67f78894f60195db2f"
+        },
+        "ocd_kernel/projection/categories/strong_vol2_source_lines.py": {
+          "byte_length": 15158,
+          "sha256": "32ca6dc1c3a6261b881eb10366e691e0e1a7019198a9049560bec532abce6d8c"
+        },
+        "ocd_kernel/projection/categories/tyerman_whitefield_source_profile.py": {
+          "byte_length": 11004,
+          "sha256": "986c991c7545e1e81deae167fd164816f4c16cc39893fd3e45d1d12e30bdd5cb"
+        },
+        "ocd_kernel/projection/categories/woolman_pg37311_source_profile.py": {
+          "byte_length": 4185,
+          "sha256": "c6ce592c1dc8ec9e58973e0acf6fa225c2f7a546869ab3cd62748c64959ec69c"
+        },
+        "ocd_kernel/projection/native_content.py": {
+          "byte_length": 52716,
+          "sha256": "0cf26976895508516f84bff8c6436acf35b5d0593632971cf5eb5a788165ff77"
+        },
+        "ocd_kernel/projection/scripture_authority.py": {
+          "byte_length": 854,
+          "sha256": "4002de91f41bc7612035b1c1683e2af0a914509a2f3173b359d0178213f82876"
+        },
+        "ocd_kernel/projection/scripture_targets_check.py": {
+          "byte_length": 3517,
+          "sha256": "5c4348a3c4f1018374a27e7abb1e0f3d6d012e3a24ee690ed24d5cc269aeaec1"
+        },
+        "ocd_kernel/reconstruction/__init__.py": {
+          "byte_length": 475,
+          "sha256": "e6ed13f040ada1d57354a3b8bfe7ce384be867031e017a72f027fe2d145848ca"
+        },
+        "ocd_kernel/reconstruction/contract.py": {
+          "byte_length": 27816,
+          "sha256": "14cb0977b1fc5ff28667edceb24596d69d3034856a6996398644fcf106550d4a"
+        },
+        "ocd_kernel/reconstruction/destination_policy.py": {
+          "byte_length": 12244,
+          "sha256": "4a08def48889862ac06ad269efd60a2250f0f034f285e372330a08c902236f84"
+        },
+        "ocd_kernel/reconstruction/text_quality.py": {
+          "byte_length": 1896,
+          "sha256": "766ef5575a4c88451926dc6bcd878de70ab459a54b6987452857b0b8d7495ad8"
+        },
+        "ocd_kernel/release/__init__.py": {
+          "byte_length": 73,
+          "sha256": "7b1787c16cb66c78124b199ca6cc53fb4d8450f2621dfbec7785e9bff7825b56"
+        },
+        "ocd_kernel/release/aquinas_public.py": {
+          "byte_length": 10501,
+          "sha256": "6cea23a778fb0b5b3498578f94aee4004494d37c48b5eecd3f5f5ba7622b4d31"
+        },
+        "ocd_kernel/release/bcp1549_public.py": {
+          "byte_length": 21840,
+          "sha256": "19515913ac316bc89915c4432ac0747d2a5670947fbf04a1c9f07794420d9e22"
+        },
+        "ocd_kernel/release/bcp1559_public.py": {
+          "byte_length": 19705,
+          "sha256": "d071a9102f89ef516161e6f48f3eaaee02007196d64a2c3a73da1dbafdcf2e80"
+        },
+        "ocd_kernel/release/bcp1662_public.py": {
+          "byte_length": 8580,
+          "sha256": "cca1ef450c8b8e3e9829925ac5886e0594ac20db1d2b41be0ee0ccd85786295d"
+        },
+        "ocd_kernel/release/build_state.py": {
+          "byte_length": 18784,
+          "sha256": "a741433b662b28a139497baacaf1d935eb451d52e69fb821fec1e8572b4b3a3c"
+        },
+        "ocd_kernel/release/catholic_encyclopedia_public.py": {
+          "byte_length": 16761,
+          "sha256": "c0a940799238ca4c15df5d6d8b85cd905b1c3ddc7a8c9b9f53d7266bd1436c45"
+        },
+        "ocd_kernel/release/features.py": {
+          "byte_length": 2863,
+          "sha256": "14bbdb74be1ccfac07543314314eea492d11893fa9b23f1d8a9abc0d8b609aba"
+        },
+        "ocd_kernel/release/final_public_privacy.py": {
+          "byte_length": 12800,
+          "sha256": "8904d8bbbcf74d46a917b1fe268bfb89e16e907c31babaa6163f05cc9a6f215b"
+        },
+        "ocd_kernel/release/form_church_government.py": {
+          "byte_length": 9999,
+          "sha256": "6ba1b48e65cb37e3bc346ef14af27fc02408f23336892f3488639ad40cb432d0"
+        },
+        "ocd_kernel/release/notices.py": {
+          "byte_length": 4696,
+          "sha256": "7be56b34b17ae9e13d6455d3da3f553c291d63b5b8c28e92c64118a19213fc6e"
+        },
+        "ocd_kernel/release/profile.py": {
+          "byte_length": 16432,
+          "sha256": "e8d0a5d9db786e8cd5dc41ce7ea21fac5595c76784b33b83e9dd377644b49fd6"
+        },
+        "ocd_kernel/release/public_allowlist.py": {
+          "byte_length": 16462,
+          "sha256": "c805d8300b1a52a0abc644655808951079135226fb39c5e8f0713c031d61ecab"
+        },
+        "ocd_kernel/release/public_rights.py": {
+          "byte_length": 37366,
+          "sha256": "1aee7402e7d1ecf497f958c77e5e1fde6e9a8b96607f44186048ac2dd1e110e7"
+        },
+        "ocd_kernel/release/public_rows.py": {
+          "byte_length": 126348,
+          "sha256": "3a0c4b95c8bb7f6bd6da746a03e87d5794b587a3da26d016342d9bca193ba828"
+        },
+        "ocd_kernel/release/publick_worship.py": {
+          "byte_length": 7898,
+          "sha256": "f9649780cfed6e49fe4f498c2754a385f21137c1287f1053bab17216336e2168"
+        },
+        "ocd_kernel/release/resume.py": {
+          "byte_length": 19014,
+          "sha256": "347d469574d7481a9de1b6ea9e79fbb6e923bf5706d5b22c8aadf3c361e1da2a"
+        },
+        "ocd_kernel/release/rights.py": {
+          "byte_length": 4198,
+          "sha256": "ed477fdabd333976f8c75e0cbb8de72f7956849180b3f611db1cdeef0778d698"
+        },
+        "ocd_kernel/release/selection.py": {
+          "byte_length": 18134,
+          "sha256": "9e274ff5b0f4f23f2a2bde5c770c4af36d5fd74e7ca5b1ec2231f7dd7b1f01ba"
+        },
+        "ocd_kernel/release/solemn_league.py": {
+          "byte_length": 7485,
+          "sha256": "9359ccd6d55b5fe4213ba42a56c8aebb177dcb99af380620ddcd98bb11eb6114"
+        },
+        "ocd_kernel/release/spurgeon_mtp_public.py": {
+          "byte_length": 6883,
+          "sha256": "124e434999a1fdc18b0c54b883213be4243a55c54edde86e8e3b109a2573c364"
+        },
+        "ocd_kernel/release/streaming.py": {
+          "byte_length": 1662,
+          "sha256": "a6c4925f8204973dc5efddf4c2e009c38a28a9af050993d44d481c618051cb28"
+        },
+        "ocd_kernel/release/sum_saving_knowledge.py": {
+          "byte_length": 7847,
+          "sha256": "198fefc5c54a5ab729f51eccf257edeeaba38000bc198a5dc4495ec092e6360e"
+        },
+        "ocd_kernel/release/typed_rows.py": {
+          "byte_length": 7505,
+          "sha256": "64bcf46fad12e561303f08b43cba9540318b64c6b413c1d306736fe2b3a8197e"
+        },
+        "ocd_kernel/release/verify.py": {
+          "byte_length": 88380,
+          "sha256": "5721d5496f8fae0fc2b12793a54c27cf929ce420e8f3398dcd17b77b54e526e3"
+        },
+        "ocd_kernel/release/watson_body_public.py": {
+          "byte_length": 9032,
+          "sha256": "e488d62cc2f63afd61babc5710fe70613f71e1fb2e36f9a29ab12dcc16dd2053"
+        },
+        "ocd_kernel/release/work_metadata.py": {
+          "byte_length": 5254,
+          "sha256": "1dc6268e34c6c5c88d8fb7501394bfefda0fb48d57f6ce083aacfd4cdd29e4ec"
+        },
+        "ocd_kernel/tei/__init__.py": {
+          "byte_length": 448,
+          "sha256": "878ce3b8eeed69cea407861245d02ef1c106ecf5f3ab4ef560cecfd10153b9fb"
+        },
+        "ocd_kernel/tei/acceptance.py": {
+          "byte_length": 86989,
+          "sha256": "d1217c8d7603effe5c25a015aae1bcf467a74e860e5cfe5a9ded70ac03e2f3bf"
+        },
+        "ocd_kernel/tei/lib025_stream_header_facts.py": {
+          "byte_length": 3847,
+          "sha256": "0946261157d4ccdb4c15475d4dc7fb71a5ca3ae7d2d02757c8f8d372bbfd0984"
+        },
+        "ocd_kernel/tei/normalization.py": {
+          "byte_length": 892,
+          "sha256": "74965e99af44b7b2b23f9601befcbe98dcdfc70ebfa7f4a6df80ad651960ba94"
+        },
+        "ocd_kernel/tei/projection_profile.py": {
+          "byte_length": 6891,
+          "sha256": "b015674ef7a1456168327ec0cf460a22382cef35adfab6b2d4030bffeb28542b"
+        },
+        "ocd_kernel/tei/selected_thml_check.py": {
+          "byte_length": 30210,
+          "sha256": "cca02607edb3659ad40ec3facc656ac3b1e6ef6bb4f25c25a74d8713b4774b3a"
+        },
+        "schemas/v2/acquisition.schema.json": {
+          "byte_length": 4993,
+          "sha256": "fc7f46a1532bb35919ed6775477e86f4258ee66e4f35cbc11cdd432b5669dc38"
+        },
+        "schemas/v2/work.schema.json": {
+          "byte_length": 7788,
+          "sha256": "a30e4dc7f72209b2c26455d46a21e1f953f0ab382605c5bc4e15942edf3c9dbb"
+        }
+      },
+      "contract": "ocd-cvw-serving-implementation-v1",
+      "frontend": {
+        "assets/review-CulGUP07.css": {
+          "byte_length": 31028,
+          "sha256": "031c957c96fc3e6cccbb3da8bf4c566e666f52b0c90a30b7610593f875a9934b"
+        },
+        "assets/review-xaC_Jsse.js": {
+          "byte_length": 277325,
+          "sha256": "2b3b5020b2696b9a8eef206eef54d3de66a1c5352a30660d7a23db7b483bb0b7"
+        },
+        "review.html": {
+          "byte_length": 424,
+          "sha256": "554c61a27b4013dda3ca7d44d467f6f2cce7c8ae8833f4a4b648f09e006126b7"
+        }
+      },
+      "runtime": {
+        "distributions": {
+          "Pillow": "12.0.0",
+          "attrs": "26.1.0",
+          "jsonschema": "4.26.0",
+          "jsonschema-specifications": "2025.9.1",
+          "referencing": "0.37.0",
+          "rpds-py": "2026.9.1"
+        },
+        "image_codecs": {
+          "avif": "1.3.0",
+          "freetype2": "2.14.1",
+          "jpg": "8.0",
+          "jpg_2000": "2.5.4",
+          "libjpeg_turbo": "3.1.2",
+          "libtiff": "4.7.1",
+          "littlecms2": "2.17",
+          "pil": "12.0.0",
+          "tkinter": "8.6",
+          "webp": "1.6.0",
+          "zlib": "1.3.1.zlib-ng",
+          "zlib_ng": "2.2.5"
+        },
+        "implementation": "CPython",
+        "machine": "AMD64",
+        "platform": "win32",
+        "python": "3.13.15",
+        "zlib": "1.3.1"
+      }
+    },
+    "implementation_sha256": "c861c5af5abaf47be07e890d80744b3eee8469dac78055169d860658718e71d8",
+    "import_identity_limitation": "Programmatic import: pre-import root pinning is unproven. Use the protected external entrypoint for at-launch visual provenance.",
+    "import_root_pinned_before_cvw_import": false,
+    "intended_import_root": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd",
+    "launcher_sha256": "139e694a052266ffa526559c88efc71c8054b7068bc7a1f8b9ccd2433b17a8be",
+    "launcher_started_at_utc": "2026-12-17T20:30:25.101Z",
+    "loaded_cvw_modules": [
+      {
+        "byte_length": 6634,
+        "module": "cvw_app.ingest_cache",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\ingest_cache.py",
+        "sha256": "7416872c540e9dd9046cdb434a8415de1d3b3164e0115229994eec23b0427470"
+      },
+      {
+        "byte_length": 13373,
+        "module": "cvw_app.json_books",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\json_books.py",
+        "sha256": "e33ea673ea4dcfb83b46e0304d6f6f73cb41fb0b370889c03b5d5f1b7641f051"
+      },
+      {
+        "byte_length": 36725,
+        "module": "cvw_app.launch_windows",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\launch_windows.py",
+        "sha256": "139e694a052266ffa526559c88efc71c8054b7068bc7a1f8b9ccd2433b17a8be"
+      },
+      {
+        "byte_length": 10195,
+        "module": "cvw_app.library_admission",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\library_admission.py",
+        "sha256": "ddcbadb2cebacaa03d47a03529d2f4508f7446618b847481bf3c3ac450c60b07"
+      },
+      {
+        "byte_length": 18898,
+        "module": "cvw_app.native_images",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\native_images.py",
+        "sha256": "8b5ebda4bf13e21d4a9dde94690936aa492e4aa2b8202c1349747ee4d9fb745a"
+      },
+      {
+        "byte_length": 42691,
+        "module": "cvw_app.renderer_nodes",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\renderer_nodes.py",
+        "sha256": "de5ab97d8a4e8efe3dc57114de14946d30fed51f098eb88f3782242a5fb06613"
+      },
+      {
+        "byte_length": 189105,
+        "module": "cvw_app.review_contract",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\review_contract.py",
+        "sha256": "5d7cdabb2024ae06fc758dc1639b5cf110bbb20dae5d953740afb209249e5b96"
+      },
+      {
+        "byte_length": 67259,
+        "module": "cvw_app.review_renderers",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\review_renderers.py",
+        "sha256": "ce7036044f496120ba996e9002ca82ba12348405b934278e9eeb0d3a6e27963e"
+      },
+      {
+        "byte_length": 41147,
+        "module": "cvw_app.review_service",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\review_service.py",
+        "sha256": "4b69e4fbe02bfb1b0373f39f5f45fd65a8d322abf1424d2427091136d6ad28b4"
+      },
+      {
+        "byte_length": 13125,
+        "module": "cvw_app.serving_identity",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\serving_identity.py",
+        "sha256": "024dfce5afbc66e519358111c59cb23388e034f5d0f73472f80ddc3ed2fc6649"
+      },
+      {
+        "byte_length": 9797,
+        "module": "cvw_app.session_observability",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\session_observability.py",
+        "sha256": "2b3e7a6b0f41d0c9f9d37780c4679cba22c32921ce96dffbc0084fdb5394b6b7"
+      },
+      {
+        "byte_length": 5001,
+        "module": "cvw_app.sword_members",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\sword_members.py",
+        "sha256": "995bfff8dd1c239c189ef873306749da44f12ce3504d302cba5166d87faaf137"
+      },
+      {
+        "byte_length": 5136,
+        "module": "cvw_app.tei_inline",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\tei_inline.py",
+        "sha256": "e04e71940e712cd278a287c1a162a1224d27cdc4748fbffdc2af22af78e175b2"
+      },
+      {
+        "byte_length": 57087,
+        "module": "cvw_app.tei_renderer",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\tei_renderer.py",
+        "sha256": "239199e75a3380b4ac43ff3d77f2155022791c24952b706bbafdf93f4df66c27"
+      },
+      {
+        "byte_length": 50,
+        "module": "ocd_kernel",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\__init__.py",
+        "sha256": "c1aa856c13fdd1e8bad66ed13656851c7369efddae324f297bbd6d0dd8a0b811"
+      },
+      {
+        "byte_length": 32,
+        "module": "ocd_kernel.lib",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\lib\\__init__.py",
+        "sha256": "a91be12d175596226f03681f759973eb407c762eb081b61a3700a77c973c8704"
+      },
+      {
+        "byte_length": 12160,
+        "module": "ocd_kernel.lib.atomic_io",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\lib\\atomic_io.py",
+        "sha256": "0065b1b2238e20619acf7e11d554e790dc026eea87e24dd7e1e9971f6f82f0dc"
+      },
+      {
+        "byte_length": 2965,
+        "module": "ocd_kernel.lib.path_io",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\lib\\path_io.py",
+        "sha256": "ace1648a7ae64713a4c3450a1cca8fa3b2f896f9cce68775083649c0930eeaa3"
+      },
+      {
+        "byte_length": 5406,
+        "module": "ocd_kernel.lib.storage_topology",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\lib\\storage_topology.py",
+        "sha256": "3d347f58f6ba91a54a5d2cf3388f64859964c6d9bce0c7e048dfbdef9229b81e"
+      },
+      {
+        "byte_length": 76,
+        "module": "ocd_kernel.library",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\library\\__init__.py",
+        "sha256": "62d908147bdd57b3b8f1d845f4cfe07bf7a88e90b0284672c7819915dc72a2d8"
+      },
+      {
+        "byte_length": 5045,
+        "module": "ocd_kernel.library._common",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\library\\_common.py",
+        "sha256": "827b23e3c52cd77daa701389febb60b9cdc23b8ea6dd80a738fdd7d0018d64f0"
+      },
+      {
+        "byte_length": 29973,
+        "module": "ocd_kernel.library.acquisitions",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\library\\acquisitions.py",
+        "sha256": "6e2576e9c86f79ebe5c3d0b30a685ecd57e0c58f8d21ab7fea0e2d5093aa59a8"
+      },
+      {
+        "byte_length": 23644,
+        "module": "ocd_kernel.library.assessment",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\library\\assessment.py",
+        "sha256": "c9287f39c7f56636214f607966f50945a334f7370f126fba2192f8a4ed391ff3"
+      },
+      {
+        "byte_length": 21850,
+        "module": "ocd_kernel.library.identities",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\library\\identities.py",
+        "sha256": "e4a0cb972707d575e254291993d900f90f7192c9755714aec39fba4b71ebb401"
+      },
+      {
+        "byte_length": 7605,
+        "module": "ocd_kernel.library.record_read",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\library\\record_read.py",
+        "sha256": "02a6f7d0b265a32785c5c46687ad6ea55f1fd865c4193fb197ef48de49914fad"
+      },
+      {
+        "byte_length": 12279,
+        "module": "ocd_kernel.library.source_selection",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\library\\source_selection.py",
+        "sha256": "e95968090550c80fb3f337043808a40ca3eb398cb4577a2b0234bf65710f5bf4"
+      },
+      {
+        "byte_length": 16619,
+        "module": "ocd_kernel.library.state",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\library\\state.py",
+        "sha256": "65bdee70105d8fd86c0e4f4cbbe9f7962b6d421171ff9cd6f61c3a05fa3ffd36"
+      },
+      {
+        "byte_length": 87587,
+        "module": "ocd_kernel.library.views",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\library\\views.py",
+        "sha256": "c37e45bbb9614ebabbc10c6c6a98684f5151e3a6746cb60660e6271857146f42"
+      },
+      {
+        "byte_length": 475,
+        "module": "ocd_kernel.reconstruction",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\reconstruction\\__init__.py",
+        "sha256": "e6ed13f040ada1d57354a3b8bfe7ce384be867031e017a72f027fe2d145848ca"
+      },
+      {
+        "byte_length": 27816,
+        "module": "ocd_kernel.reconstruction.contract",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\reconstruction\\contract.py",
+        "sha256": "14cb0977b1fc5ff28667edceb24596d69d3034856a6996398644fcf106550d4a"
+      },
+      {
+        "byte_length": 1896,
+        "module": "ocd_kernel.reconstruction.text_quality",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\reconstruction\\text_quality.py",
+        "sha256": "766ef5575a4c88451926dc6bcd878de70ab459a54b6987452857b0b8d7495ad8"
+      },
+      {
+        "byte_length": 448,
+        "module": "ocd_kernel.tei",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\tei\\__init__.py",
+        "sha256": "878ce3b8eeed69cea407861245d02ef1c106ecf5f3ab4ef560cecfd10153b9fb"
+      },
+      {
+        "byte_length": 86989,
+        "module": "ocd_kernel.tei.acceptance",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\tei\\acceptance.py",
+        "sha256": "d1217c8d7603effe5c25a015aae1bcf467a74e860e5cfe5a9ded70ac03e2f3bf"
+      },
+      {
+        "byte_length": 892,
+        "module": "ocd_kernel.tei.normalization",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\tei\\normalization.py",
+        "sha256": "74965e99af44b7b2b23f9601befcbe98dcdfc70ebfa7f4a6df80ad651960ba94"
+      },
+      {
+        "byte_length": 6891,
+        "module": "ocd_kernel.tei.projection_profile",
+        "resolved_path": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\tei\\projection_profile.py",
+        "sha256": "b015674ef7a1456168327ec0cf460a22382cef35adfab6b2d4030bffeb28542b"
+      }
+    ],
+    "loaded_module_origin_check": "pass",
+    "namespace_packages": [
+      {
+        "concrete_imported_modules": [
+          "cvw_app/ingest_cache.py",
+          "cvw_app/json_books.py",
+          "cvw_app/launch_windows.py",
+          "cvw_app/library_admission.py",
+          "cvw_app/native_images.py",
+          "cvw_app/renderer_nodes.py",
+          "cvw_app/review_contract.py",
+          "cvw_app/review_renderers.py",
+          "cvw_app/review_service.py",
+          "cvw_app/serving_identity.py",
+          "cvw_app/session_observability.py",
+          "cvw_app/sword_members.py",
+          "cvw_app/tei_inline.py",
+          "cvw_app/tei_renderer.py"
+        ],
+        "file": null,
+        "package": "cvw_app",
+        "path_entries": [
+          "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app",
+          "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app"
+        ]
+      }
+    ],
+    "pid": 12268,
+    "process_start_time_scope": "OS process creation",
+    "process_started_at_utc": "2026-12-17T20:30:24.793Z",
+    "protected_input_identities": {
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\build\\tei\\luther_95_theses_oracle.py": {
+        "byte_length": 32648,
+        "sha256": "b3df0f7f8fdb58dbf6e6e6430c1daafb2f31152aa9cdaf51bf00b01ee828082a"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\build\\tei\\luther_95_theses_reconstruction.py": {
+        "byte_length": 22970,
+        "sha256": "ad0db35e0a5ee2c846efe69679f8ea79fdcc53526c5a76142e2f47a04b04f4dc"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\library\\works\\luther-95-theses\\forms\\luther-95-theses-english\\editions\\luther-95-theses-pg274-english\\acquisitions\\luther-95-theses-pg274-acquired.json": {
+        "byte_length": 1325,
+        "sha256": "e77de77627340ca9ef9cbdd124dbe3ccf006ab2a600dd6147d42c27779ed08e4"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\library\\works\\luther-95-theses\\work.json": {
+        "byte_length": 1288,
+        "sha256": "3d0bb690d30b67f3272467b83833bca58850e0a5f6e613eb4abf6d93ca654cd8"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\reconstruction\\schemas\\candidate-package-v1.schema.json": {
+        "byte_length": 2173,
+        "sha256": "3aea71ac3407e3ac9b82a6ba89e13430251de685f8efd2399e1bd5176f41a4e3"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\tei\\vendor\\xsd\\tei_all.xsd": {
+        "byte_length": 1108622,
+        "sha256": "2d886fb9354567ab91d8a52286ef66276c6a932228ccbec04d7c4c9b6aa5a05f"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\README.source.md": {
+        "byte_length": 3188,
+        "sha256": "61297d5231d823060f303105936e839f09b8dcb42efbc422df655270347fffe4"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.reconstruction-profile.json": {
+        "byte_length": 6502,
+        "sha256": "13f8db5e234363ee0b8e1250730a3c5abb846d759beebf2b5a52e9e135527488"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.source-accountability.schema.json": {
+        "byte_length": 3208,
+        "sha256": "dc89391fc0f0ebdc7fdecc2bf583ab0ac190edbfe50870012af4bdb8b29a2acc"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.source-manifest.json": {
+        "byte_length": 4107,
+        "sha256": "15a0dff44298e982468c818db9d2ebc284edf28f556f7574ca83d52058b64d27"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.validation-policy.json": {
+        "byte_length": 1167,
+        "sha256": "fce20ae0501fedf2e188ae9bf61449668ef6b65c47fa27a2fbfd931fa5cdcd36"
+      },
+      "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\pg274.txt": {
+        "byte_length": 50091,
+        "sha256": "edb5dbcb5363073aa8392f40ebc9696ed566dc7e4143bce23440cff1f411b1c2"
+      },
+      "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\README.source.md": {
+        "byte_length": 3188,
+        "sha256": "61297d5231d823060f303105936e839f09b8dcb42efbc422df655270347fffe4"
+      },
+      "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\content.tei.xml": {
+        "byte_length": 21470,
+        "sha256": "e49b13db97bdfb2d2b2271e6a62ed0bacf44312f05af063183fd7fd1ed1c5ba0"
+      },
+      "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\manifest.json": {
+        "byte_length": 1321,
+        "sha256": "f354d130474125b129dd96d2909d5fafc07f6443460e32bbd06745e023160df0"
+      },
+      "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\provenance.json": {
+        "byte_length": 7803,
+        "sha256": "32c87ccdb910f11aca0491b76bc1d1c72b9434d108ae49573c2adb9a7ace7f9d"
+      },
+      "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\source-accountability.json": {
+        "byte_length": 4987,
+        "sha256": "2dc5c64050e0fd507c1493e2247655b4a5245ee310c92eea2d119c4f58c793c2"
+      },
+      "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\unresolved.jsonl": {
+        "byte_length": 1502,
+        "sha256": "2710f152f1e4a98ec9952af2182d9de377cc11f8d797aa32eb83afc15a5547d7"
+      },
+      "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\text-quality.json": {
+        "byte_length": 7967,
+        "sha256": "61ce1045a3da42dfd8c4cf32ef7d9e3e3cdfe7f777dfc4fd93a64d766cc8700b"
+      },
+      "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\validation.json": {
+        "byte_length": 1561,
+        "sha256": "ad98733feda58f347e6f67f95e01abfbdf62e576f60f59c83b06a89aac72062b"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\build\\tei\\luther_95_theses_oracle.py": {
+        "byte_length": 32648,
+        "sha256": "b3df0f7f8fdb58dbf6e6e6430c1daafb2f31152aa9cdaf51bf00b01ee828082a"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\build\\tei\\luther_95_theses_reconstruction.py": {
+        "byte_length": 22970,
+        "sha256": "ad0db35e0a5ee2c846efe69679f8ea79fdcc53526c5a76142e2f47a04b04f4dc"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\library\\works\\luther-95-theses\\forms\\luther-95-theses-english\\editions\\luther-95-theses-pg274-english\\acquisitions\\luther-95-theses-pg274-acquired.json": {
+        "byte_length": 1325,
+        "sha256": "e77de77627340ca9ef9cbdd124dbe3ccf006ab2a600dd6147d42c27779ed08e4"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\library\\works\\luther-95-theses\\work.json": {
+        "byte_length": 1288,
+        "sha256": "3d0bb690d30b67f3272467b83833bca58850e0a5f6e613eb4abf6d93ca654cd8"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\reconstruction\\schemas\\candidate-package-v1.schema.json": {
+        "byte_length": 2173,
+        "sha256": "3aea71ac3407e3ac9b82a6ba89e13430251de685f8efd2399e1bd5176f41a4e3"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\tei\\vendor\\xsd\\tei_all.xsd": {
+        "byte_length": 1108622,
+        "sha256": "2d886fb9354567ab91d8a52286ef66276c6a932228ccbec04d7c4c9b6aa5a05f"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\README.source.md": {
+        "byte_length": 3188,
+        "sha256": "61297d5231d823060f303105936e839f09b8dcb42efbc422df655270347fffe4"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.reconstruction-profile.json": {
+        "byte_length": 6502,
+        "sha256": "13f8db5e234363ee0b8e1250730a3c5abb846d759beebf2b5a52e9e135527488"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.source-accountability.schema.json": {
+        "byte_length": 3208,
+        "sha256": "dc89391fc0f0ebdc7fdecc2bf583ab0ac190edbfe50870012af4bdb8b29a2acc"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.validation-policy.json": {
+        "byte_length": 1167,
+        "sha256": "fce20ae0501fedf2e188ae9bf61449668ef6b65c47fa27a2fbfd931fa5cdcd36"
+      },
+      "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\pg274.txt": {
+        "byte_length": 50091,
+        "sha256": "edb5dbcb5363073aa8392f40ebc9696ed566dc7e4143bce23440cff1f411b1c2"
+      },
+      "protected_roots": [
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\.git",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\.scratch",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\acceptance",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\build\\tei\\luther_95_theses_oracle.py",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\build\\tei\\luther_95_theses_reconstruction.py",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\cvw_app\\dist",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\data",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\exports",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\graphify-out",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ir",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\library\\works\\luther-95-theses\\forms\\luther-95-theses-english\\editions\\luther-95-theses-pg274-english\\acquisitions\\luther-95-theses-pg274-acquired.json",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\library\\works\\luther-95-theses\\work.json",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\reconstruction\\schemas\\candidate-package-v1.schema.json",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\tei\\vendor\\xsd\\tei_all.xsd",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\publication",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\raw",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\reports",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\schemas",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\README.source.md",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.reconstruction-profile.json",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.source-accountability.schema.json",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.source-manifest.json",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.validation-policy.json",
+        "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\pg274.txt",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\README.source.md",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\content.tei.xml",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\manifest.json",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\provenance.json",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\source-accountability.json",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\package\\unresolved.jsonl",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\text-quality.json",
+        "F:\\Freebuff\\temp\\ocd-luther-candidate-b\\validation.json",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\build\\tei\\luther_95_theses_oracle.py",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\build\\tei\\luther_95_theses_reconstruction.py",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\library\\works\\luther-95-theses\\forms\\luther-95-theses-english\\editions\\luther-95-theses-pg274-english\\acquisitions\\luther-95-theses-pg274-acquired.json",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\library\\works\\luther-95-theses\\work.json",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\reconstruction\\schemas\\candidate-package-v1.schema.json",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\ocd_kernel\\tei\\vendor\\xsd\\tei_all.xsd",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\README.source.md",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.reconstruction-profile.json",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.source-accountability.schema.json",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\luther-95-theses.validation-policy.json",
+        "\\\\?\\F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd\\sources\\luther-95-theses\\pg274.txt"
+      ],
+      "repository_root": "F:\\Freebuff\\app-data\\desktop\\local-projects\\2331f839-8be8-4426-a115-d722466c6bea\\ocd"
+    },
+    "renderer_modules_sha256": "af215dc5b199b20cdab2a18a871a5df8223080838ba86963ca98ed13939d5ab4",
+    "renderer_sha256": "ce7036044f496120ba996e9002ca82ba12348405b934278e9eeb0d3a6e27963e",
+    "review_contract_sha256": "5d7cdabb2024ae06fc758dc1639b5cf110bbb20dae5d953740afb209249e5b96",
+    "service_sha256": "4b69e4fbe02bfb1b0373f39f5f45fd65a8d322abf1424d2427091136d6ad28b4",
+    "snapshot_sha256": "678b6af8b249d28e15392ab21a5c5557ceeaab53bf5f4104eb4a33c2ef788e53"
+  }
+}
