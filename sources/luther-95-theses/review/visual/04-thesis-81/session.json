@@ -1,0 +1,66 @@
+{
+  "contract": "ocd-corpus-review-session-v1",
+  "session": {
+    "browser_dispatch": "returned_false",
+    "candidate_sha256": [
+      "f354d130474125b129dd96d2909d5fafc07f6443460e32bbd06745e023160df0"
+    ],
+    "catalog_sha256": null,
+    "host": "127.0.0.1",
+    "implementation_contract": "ocd-cvw-serving-implementation-v1",
+    "implementation_sha256": "c861c5af5abaf47be07e890d80744b3eee8469dac78055169d860658718e71d8",
+    "origin": "http://127.0.0.1:54383",
+    "phases": {
+      "bind": {
+        "completed": true,
+        "elapsed_ms": 11,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:26.543Z"
+      },
+      "browser_dispatch": {
+        "completed": true,
+        "elapsed_ms": 4,
+        "outcome": "failed",
+        "started_at_utc": "2026-12-17T20:30:27.009Z"
+      },
+      "candidate_validation": {
+        "completed": true,
+        "elapsed_ms": 51,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:25.118Z"
+      },
+      "identity": {
+        "completed": true,
+        "elapsed_ms": 1369,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:25.169Z"
+      },
+      "readiness": {
+        "completed": true,
+        "elapsed_ms": 440,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:26.562Z"
+      },
+      "resolve_inputs": {
+        "completed": true,
+        "elapsed_ms": 17,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:25.101Z"
+      },
+      "thread_start": {
+        "completed": true,
+        "elapsed_ms": 1,
+        "outcome": "completed",
+        "started_at_utc": "2026-12-17T20:30:26.557Z"
+      }
+    },
+    "pid": 12268,
+    "port": 54383,
+    "preflight_elapsed_ms": 51,
+    "requested_port": 0,
+    "session_id": "2079546c931443aa96667023f7401376",
+    "startup_snapshot_sha256": "678b6af8b249d28e15392ab21a5c5557ceeaab53bf5f4104eb4a33c2ef788e53",
+    "state": "ready",
+    "time_to_ready_ms": 1904
+  }
+}

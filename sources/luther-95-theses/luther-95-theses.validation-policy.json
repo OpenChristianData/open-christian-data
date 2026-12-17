@@ -1,0 +1,37 @@
+{
+  "contract": "ocd-luther-95-theses-validation-policy-v1",
+  "policy_id": "luther-95-theses-pg274-english-policy-v1",
+  "oracle_id": "ocd-luther-95-theses-independent-source-oracle",
+  "candidate_status": "nonaccepted",
+  "checks": [
+    "literal-retained-source-byte-binding",
+    "complete-crlf-line-region-accounting",
+    "source-derived-95-thesis-inventory",
+    "tei-p5-xsd",
+    "candidate-package-integrity",
+    "source-accountability-schema",
+    "mutation-rejection",
+    "fresh-process-determinism",
+    "producer-independent-oracle"
+  ],
+  "required_package_members": [
+    "README.source.md",
+    "content.tei.xml",
+    "manifest.json",
+    "provenance.json",
+    "source-accountability.json",
+    "unresolved.jsonl"
+  ],
+  "forbidden_oracle_imports": [
+    "build.tei.luther_95_theses_reconstruction"
+  ],
+  "required_unresolved_ids": [
+    "luther-95-theses-scope-confirmation",
+    "luther-95-theses-printed-witness-review",
+    "luther-95-theses-latin-witness-exclusion",
+    "luther-95-theses-source-quality-review",
+    "luther-95-theses-rights-review",
+    "luther-95-theses-textual-acceptance",
+    "luther-95-theses-publication-review"
+  ]
+}

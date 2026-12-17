@@ -1,0 +1,71 @@
+{
+  "contract": "ocd-luther-95-theses-profile-v1",
+  "work_id": "luther-95-theses",
+  "edition_id": "luther-95-theses-pg274-english",
+  "acquisition_id": "luther-95-theses-pg274-acquired",
+  "textual_form_id": "luther-95-theses-english",
+  "source_id": "luther-95-theses-pg274-english-retained",
+  "acquisition_lead_id": "TFR-20261001-08",
+  "source": {
+    "path": "sources/luther-95-theses/pg274.txt",
+    "bytes": 50091,
+    "sha256": "edb5dbcb5363073aa8392f40ebc9696ed566dc7e4143bce23440cff1f411b1c2",
+    "encoding": "UTF-8",
+    "newline": "CRLF",
+    "line_count": 1122
+  },
+  "identity": {
+    "work_title": "Disputation of Doctor Martin Luther on the Power and Efficacy of Indulgences",
+    "creator_statement": "Martin Luther",
+    "translator_editor_statement": "Adolph Spaeth, L.D. Reed, Henry Eyster Jacobs, et Al., Trans. & Eds.",
+    "publication_statement": "(Philadelphia: A. J. Holman Company, 1915), Vol. 1, pp. 29-38.",
+    "work_date": "1517",
+    "historical_publication_year": "1915",
+    "historical_publisher": "A. J. Holman Company",
+    "historical_pub_place": "Philadelphia",
+    "language": "en",
+    "original_language": "la"
+  },
+  "rights": {
+    "historical_text": "Public domain in the United States (1915 English translation).",
+    "digital_file": "Project Gutenberg eBook #274 records 'Public domain in the USA'; Project Gutenberg License terms apply to the retained digital file and its identifiers.",
+    "provider_url": "https://www.gutenberg.org/ebooks/274",
+    "source_url": "https://www.gutenberg.org/cache/epub/274/pg274.txt",
+    "license_url": "https://www.gutenberg.org/policy/license.html",
+    "retrieved": "2026-12-17",
+    "status": "not-assessed; no publication clearance"
+  },
+  "contributor_credit": "Unit 7 Online (https://unit7.online)",
+  "issue_url": "https://github.com/OpenChristianData/open-christian-data/issues/1",
+  "selection": "Complete English work only: title page, body heading and date, opening paragraphs, and 95 numbered theses. Project Gutenberg wrapper and license, the Project Wittenberg conversion notice, and the separate Latin Disputatio remain in the retained file and are excluded from the English TEI.",
+  "transformation_policy": "Hard line wraps and repeated intra-line spaces in mapped prose are normalized to single spaces. Paragraph and thesis boundaries are mapped to TEI structure, and thesis numbers become list item @n values. Wording and punctuation are unchanged; no dehyphenation or spelling correction is applied.",
+  "expected": {
+    "thesis_count": 95,
+    "title_page_text_lines": 7,
+    "heading_lines": 3,
+    "date_paragraphs": 1,
+    "introduction_paragraphs": 2
+  },
+  "regions": [
+    {"id": "pg-header", "start_line": 1, "end_line": 24, "disposition": "excluded", "tei_target": null, "reason": "Project Gutenberg metadata and terms wrapper; retained, excluded from literary TEI."},
+    {"id": "pg-start-marker", "start_line": 25, "end_line": 25, "disposition": "excluded", "tei_target": null, "reason": "Project Gutenberg start marker; retained, excluded from literary TEI."},
+    {"id": "blank-before-english", "start_line": 26, "end_line": 37, "disposition": "excluded", "tei_target": null, "reason": "Blank wrapper lines."},
+    {"id": "english-title-page", "start_line": 38, "end_line": 47, "disposition": "mapped", "tei_target": "front/div[@type='title-page']", "reason": "Mapped to TEI front title-page paragraphs and line breaks."},
+    {"id": "blank-after-title-page", "start_line": 48, "end_line": 51, "disposition": "excluded", "tei_target": null, "reason": "Blank separator."},
+    {"id": "english-heading-and-date", "start_line": 52, "end_line": 56, "disposition": "mapped", "tei_target": "body/div[@type='work']/head and p[@n='date']", "reason": "Mapped to body heading with source line breaks and date paragraph."},
+    {"id": "blank-before-introduction", "start_line": 57, "end_line": 57, "disposition": "excluded", "tei_target": null, "reason": "Blank separator."},
+    {"id": "english-introduction", "start_line": 58, "end_line": 65, "disposition": "mapped", "tei_target": "body/div[@type='work']/p[@n='introduction'] and p[@n='invocation']", "reason": "Mapped to two opening paragraphs with hard wraps normalized."},
+    {"id": "blank-before-theses", "start_line": 66, "end_line": 66, "disposition": "excluded", "tei_target": null, "reason": "Blank separator."},
+    {"id": "english-theses", "start_line": 67, "end_line": 408, "disposition": "mapped", "tei_target": "body/div[@type='work']/list[@type='ordered'][@subtype='theses']", "reason": "Mapped to a 95-item ordered TEI list with subtype theses and item @n numbers, including the three theses that start mid-line in the digital witness (8, 23, 81)."},
+    {"id": "blank-after-english", "start_line": 409, "end_line": 411, "disposition": "excluded", "tei_target": null, "reason": "Blank separator."},
+    {"id": "english-conversion-notice", "start_line": 412, "end_line": 425, "disposition": "excluded", "tei_target": null, "reason": "Project Wittenberg ASCII conversion credit and contact notice; support material, not literary text; retained and credited in README.source.md."},
+    {"id": "blank-before-latin", "start_line": 426, "end_line": 428, "disposition": "excluded", "tei_target": null, "reason": "Blank separator."},
+    {"id": "latin-witness", "start_line": 429, "end_line": 759, "disposition": "excluded", "tei_target": null, "reason": "Separate Latin Disputatio witness in the same retained file; outside the English edition scope and not assessed by this candidate."},
+    {"id": "blank-before-end-line", "start_line": 760, "end_line": 767, "disposition": "excluded", "tei_target": null, "reason": "Blank separator."},
+    {"id": "pg-end-line", "start_line": 768, "end_line": 768, "disposition": "excluded", "tei_target": null, "reason": "Project Gutenberg end line."},
+    {"id": "blank-before-end-marker", "start_line": 769, "end_line": 771, "disposition": "excluded", "tei_target": null, "reason": "Blank separator."},
+    {"id": "pg-end-marker", "start_line": 772, "end_line": 772, "disposition": "excluded", "tei_target": null, "reason": "Project Gutenberg end marker."},
+    {"id": "blank-after-end-marker", "start_line": 773, "end_line": 776, "disposition": "excluded", "tei_target": null, "reason": "Blank separator."},
+    {"id": "pg-license", "start_line": 777, "end_line": 1122, "disposition": "excluded", "tei_target": null, "reason": "Project Gutenberg license; retained and hash-bound."}
+  ]
+}

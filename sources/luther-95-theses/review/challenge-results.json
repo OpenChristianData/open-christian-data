@@ -1,0 +1,133 @@
+{
+  "contract": "ocd-luther-95-theses-challenge-results-v1",
+  "status": "pass",
+  "observed_on": "2026-12-17",
+  "source_manifest_sha256": "15a0dff44298e982468c818db9d2ebc284edf28f556f7574ca83d52058b64d27",
+  "candidate_sha256": "f354d130474125b129dd96d2909d5fafc07f6443460e32bbd06745e023160df0",
+  "baseline": {
+    "status": "pass",
+    "oracle_id": "ocd-luther-95-theses-independent-source-oracle",
+    "oracle_version": "1",
+    "oracle_result_sha256": "e73b044d178542a06d18b8c298d94e49967f6b28c573269cf13e6387800c353f",
+    "validation_report_sha256": "5e6fcd82d8c7d4405859f3f65d19cf13d1c2d537d417f6d35bcd6dba5f841f40",
+    "validation_status": "pass",
+    "findings": []
+  },
+  "determinism": {
+    "fresh_processes": true,
+    "different_working_directories": true,
+    "identical_bytes": true,
+    "identical_summary": true,
+    "runner_summary_sha256": "e773a17503ca30970707efab0208e5a904bd165d5eb6cc7fc96e5102b2c07568",
+    "file_digests": {
+      "package/content.tei.xml": "e49b13db97bdfb2d2b2271e6a62ed0bacf44312f05af063183fd7fd1ed1c5ba0",
+      "package/manifest.json": "f354d130474125b129dd96d2909d5fafc07f6443460e32bbd06745e023160df0",
+      "package/provenance.json": "32c87ccdb910f11aca0491b76bc1d1c72b9434d108ae49573c2adb9a7ace7f9d",
+      "package/README.source.md": "61297d5231d823060f303105936e839f09b8dcb42efbc422df655270347fffe4",
+      "package/source-accountability.json": "2dc5c64050e0fd507c1493e2247655b4a5245ee310c92eea2d119c4f58c793c2",
+      "package/unresolved.jsonl": "2710f152f1e4a98ec9952af2182d9de377cc11f8d797aa32eb83afc15a5547d7",
+      "validation.json": "ad98733feda58f347e6f67f95e01abfbdf62e576f60f59c83b06a89aac72062b",
+      "text-quality.json": "61ce1045a3da42dfd8c4cf32ef7d9e3e3cdfe7f777dfc4fd93a64d766cc8700b"
+    }
+  },
+  "source_authority_challenge": {
+    "baseline_load": "pass",
+    "mutated_member": "sources/luther-95-theses/pg274.txt",
+    "mutation": "append one byte",
+    "observed_error": "retained-pg274-text authority bytes drifted",
+    "rejected": true,
+    "baseline_manifest_sha256": "15a0dff44298e982468c818db9d2ebc284edf28f556f7574ca83d52058b64d27"
+  },
+  "package_integrity_challenge": {
+    "id": "unsealed_tei_change",
+    "observed_error": "content.tei.xml bytes drifted",
+    "rejected": true
+  },
+  "candidate_mutations": [
+    {
+      "id": "omit_thesis_95",
+      "expected_error_contains": "thesis count drifted",
+      "observed_error": "Luther TEI thesis count drifted",
+      "rejected": true
+    },
+    {
+      "id": "swap_theses_8_and_23",
+      "expected_error_contains": "thesis 8",
+      "observed_error": "Luther TEI thesis 8 order, identity, or text drifted",
+      "rejected": true
+    },
+    {
+      "id": "alter_thesis_1_word",
+      "expected_error_contains": "thesis 1",
+      "observed_error": "Luther TEI thesis 1 order, identity, or text drifted",
+      "rejected": true
+    },
+    {
+      "id": "change_thesis_95_number",
+      "expected_error_contains": "thesis 95",
+      "observed_error": "Luther TEI thesis 95 order, identity, or text drifted",
+      "rejected": true
+    },
+    {
+      "id": "append_thesis_95",
+      "expected_error_contains": "thesis 95",
+      "observed_error": "Luther TEI thesis 95 order, identity, or text drifted",
+      "rejected": true
+    },
+    {
+      "id": "drop_title_page_line",
+      "expected_error_contains": "title-page child order drifted",
+      "observed_error": "Luther title-page child order drifted",
+      "rejected": true
+    },
+    {
+      "id": "alter_credit",
+      "expected_error_contains": "name element drifted",
+      "observed_error": "Luther name element drifted",
+      "rejected": true
+    },
+    {
+      "id": "alter_invocation",
+      "expected_error_contains": "p element drifted",
+      "observed_error": "Luther p element drifted",
+      "rejected": true
+    },
+    {
+      "id": "inject_paragraph",
+      "expected_error_contains": "work child order drifted",
+      "observed_error": "Luther work child order drifted",
+      "rejected": true
+    },
+    {
+      "id": "alter_source_digest",
+      "expected_error_contains": "idno element drifted",
+      "observed_error": "Luther idno element drifted",
+      "rejected": true
+    },
+    {
+      "id": "alter_accountability",
+      "expected_error_contains": "source accountability drifted",
+      "observed_error": "Luther source accountability drifted",
+      "rejected": true
+    },
+    {
+      "id": "accept_provenance",
+      "expected_error_contains": "provenance or metadata drifted",
+      "observed_error": "Luther provenance or metadata drifted",
+      "rejected": true
+    },
+    {
+      "id": "drop_unresolved_scope",
+      "expected_error_contains": "unresolved scope drifted",
+      "observed_error": "Luther unresolved scope drifted",
+      "rejected": true
+    },
+    {
+      "id": "append_readme_claim",
+      "expected_error_contains": "source attribution README drifted",
+      "observed_error": "Luther source attribution README drifted",
+      "rejected": true
+    }
+  ],
+  "all_mutations_rejected": true
+}

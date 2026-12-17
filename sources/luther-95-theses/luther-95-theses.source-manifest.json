@@ -1,0 +1,96 @@
+{
+  "contract": "ocd-source-manifest-v1",
+  "source_id": "luther-95-theses-pg274-english-retained",
+  "work_id": "luther-95-theses",
+  "edition_id": "luther-95-theses-pg274-english",
+  "acquisition_id": "luther-95-theses-pg274-acquired",
+  "issue_url": "https://github.com/OpenChristianData/open-christian-data/issues/1",
+  "source_selection": {
+    "authority": "retained-pg274-text",
+    "selection": "English work only (retained lines 38-47, 52-56, 58-65, and 67-408). Project Gutenberg wrapper and license, the Project Wittenberg conversion notice, and the separate Latin Disputatio remain in the retained file and are excluded from the English TEI."
+  },
+  "authorities": [
+    {
+      "name": "retained-pg274-text",
+      "path": "sources/luther-95-theses/pg274.txt",
+      "role": "primary-source",
+      "bytes": 50091,
+      "sha256": "edb5dbcb5363073aa8392f40ebc9696ed566dc7e4143bce23440cff1f411b1c2"
+    },
+    {
+      "name": "source-attribution-readme",
+      "path": "sources/luther-95-theses/README.source.md",
+      "role": "source-attribution-readme",
+      "bytes": 3188,
+      "sha256": "61297d5231d823060f303105936e839f09b8dcb42efbc422df655270347fffe4"
+    },
+    {
+      "name": "reconstruction-profile",
+      "path": "sources/luther-95-theses/luther-95-theses.reconstruction-profile.json",
+      "role": "complete-source-feature-profile",
+      "bytes": 6502,
+      "sha256": "13f8db5e234363ee0b8e1250730a3c5abb846d759beebf2b5a52e9e135527488"
+    },
+    {
+      "name": "validation-policy",
+      "path": "sources/luther-95-theses/luther-95-theses.validation-policy.json",
+      "role": "independent-validation-policy",
+      "bytes": 1167,
+      "sha256": "fce20ae0501fedf2e188ae9bf61449668ef6b65c47fa27a2fbfd931fa5cdcd36"
+    },
+    {
+      "name": "source-accountability-schema",
+      "path": "sources/luther-95-theses/luther-95-theses.source-accountability.schema.json",
+      "role": "complete-source-accountability-schema",
+      "bytes": 3208,
+      "sha256": "dc89391fc0f0ebdc7fdecc2bf583ab0ac190edbfe50870012af4bdb8b29a2acc"
+    },
+    {
+      "name": "tei-p5-xsd",
+      "path": "ocd_kernel/tei/vendor/xsd/tei_all.xsd",
+      "role": "tei-validation-schema",
+      "bytes": 1108622,
+      "sha256": "2d886fb9354567ab91d8a52286ef66276c6a932228ccbec04d7c4c9b6aa5a05f"
+    },
+    {
+      "name": "candidate-package-schema",
+      "path": "ocd_kernel/reconstruction/schemas/candidate-package-v1.schema.json",
+      "role": "candidate-package-schema",
+      "bytes": 2173,
+      "sha256": "3aea71ac3407e3ac9b82a6ba89e13430251de685f8efd2399e1bd5176f41a4e3"
+    },
+    {
+      "name": "work-identity-config",
+      "path": "library/works/luther-95-theses/work.json",
+      "role": "work-identity-config",
+      "bytes": 1288,
+      "sha256": "3d0bb690d30b67f3272467b83833bca58850e0a5f6e613eb4abf6d93ca654cd8"
+    },
+    {
+      "name": "acquisition-selection-authority",
+      "path": "library/works/luther-95-theses/forms/luther-95-theses-english/editions/luther-95-theses-pg274-english/acquisitions/luther-95-theses-pg274-acquired.json",
+      "role": "acquisition-selection-authority",
+      "bytes": 1325,
+      "sha256": "e77de77627340ca9ef9cbdd124dbe3ccf006ab2a600dd6147d42c27779ed08e4"
+    }
+  ],
+  "converter": {
+    "id": "ocd-luther-95-theses-pg274-english-to-tei",
+    "version": "1",
+    "callable": "_convert",
+    "implementation_path": "build/tei/luther_95_theses_reconstruction.py",
+    "implementation_sha256": "ad0db35e0a5ee2c846efe69679f8ea79fdcc53526c5a76142e2f47a04b04f4dc"
+  },
+  "validator": {
+    "id": "ocd-luther-95-theses-independent-source-oracle",
+    "version": "1",
+    "callable": "_oracle",
+    "implementation_path": "build/tei/luther_95_theses_oracle.py",
+    "implementation_sha256": "b3df0f7f8fdb58dbf6e6e6430c1daafb2f31152aa9cdaf51bf00b01ee828082a",
+    "import_closure_sha256": "8e176aa80c721a04277d1681590b8a165891e42c512d6a257c094b5c0c3d3b4e"
+  },
+  "package_schema": {
+    "path": "ocd_kernel/reconstruction/schemas/candidate-package-v1.schema.json",
+    "sha256": "3aea71ac3407e3ac9b82a6ba89e13430251de685f8efd2399e1bd5176f41a4e3"
+  }
+}

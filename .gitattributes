@@ -6360,3 +6360,6 @@ tests/fixtures/reconstruction-runtime/authorities/pre-authority-index-contract.p
 # Preserve the exact historical scan-correction authority bytes.
 "/sources/structured-text/robertson-keywords-1906/scan-corrections.v2.json" text eol=crlf
 "/sources/structured-text/robertson-keywords-1906/scan-text-review-20261011.json" text eol=crlf
+
+# Retained Luther 95 Theses source bytes are CRLF and SHA-256 bound.
+sources/luther-95-theses/pg274.txt -text !eol
